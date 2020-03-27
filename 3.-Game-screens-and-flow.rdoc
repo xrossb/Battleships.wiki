@@ -1,11 +1,12 @@
 Intro Page
+
 ![](https://www.mobygames.com/images/shots/l/896205-battleship-amiga-screenshot-title-screen.png)
 
 Main Menu
 ![](https://www.mobygames.com/images/shots/l/896193-battleship-amiga-screenshot-starting-a-new-game.png)
 
 Options 
-
+``
 
 Ingame Page
 ![](https://www.mobygames.com/images/shots/l/896210-battleship-amiga-screenshot-firing-at-the-enemy-fleet.png)
