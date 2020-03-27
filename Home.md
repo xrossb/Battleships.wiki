@@ -2,7 +2,7 @@ Welcome to the Battleships wiki!
 
 ## Table of contents:
 
-1. [Team and Title Details]()
+1. [Team and Title Details](https://github.com/xrossb/Battleships/wiki/1.-Team-and-Title-Details)
 1. [Overview of the Gameplay]()
 1. [Game Screens and Flow]()
 1. [User Interface]()
