@@ -7,4 +7,4 @@ Welcome to the Battleships wiki!
 1. [Game Screens and Flow](https://github.com/xrossb/Battleships/wiki/3.-Game-screens-and-flow)
 1. [User Interface]()
 1. [Gameplay]()
-1. [Assets]()
+1. [Assets](https://github.com/xrossb/Battleships/wiki/6.-Assets)
