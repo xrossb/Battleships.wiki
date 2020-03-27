@@ -3,15 +3,18 @@ This is the cover page of the game.
 https://www.mobygames.com/images/shots/l/896205-battleship-amiga-screenshot-title-screen.png
 
 == Main Menu
-This is main menu page.
+This is main menu page. There are a few options to chose from. 
 https://www.mobygames.com/images/shots/l/171200-battleship-atari-st-screenshot-main-menu.png
 
 == Ingame Page
+The game page has a few buttons and you can play using the on screen controller. 
 https://www.mobygames.com/images/shots/l/896210-battleship-amiga-screenshot-firing-at-the-enemy-fleet.png
 https://www.mobygames.com/images/shots/l/896197-battleship-amiga-screenshot-alas-enemy-cannons-take-out-my.png
 
 == High Score
+This page show scores. 
 https://www.mobygames.com/images/shots/l/896202-battleship-amiga-screenshot-the-computer-bluntly-informs-me.png
 
 == Closing Page
+This page will show the result and close the game.
 https://www.mobygames.com/images/shots/l/171208-battleship-atari-st-screenshot-game-over.png
